@@ -1,7 +1,5 @@
 
-# DHCP Snooping and IP Snooping
-
-Configuration:
+### Configuration:
 
 Step 1: Configure DHCP Snooping trusted interfaces. Trusted interfaces usually connected to DHCP Server and Trunk interfaces.
  
