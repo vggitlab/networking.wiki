@@ -12,7 +12,7 @@ Step 2: Enable DHCP snooping on VLAN.
   
  `ip dhcp snooping vlan 100`
   
-Step 3: Activate DHCP Snooping on switch.
+Step 3: Activate DHCP Snooping on the switch.
   
  `ip dhcp snooping`
   
@@ -25,7 +25,7 @@ Step 4: Enable IP Snooping on interfaces, which connected to client devices.
 
 ***
 
-Verification commands:
+### Verification commands:
 - DHCP Snooping
 
  `show ip dhcp snooping`
