@@ -1,1 +1,0 @@
-![Syslog01](https://user-images.githubusercontent.com/59527200/91764736-1a01a480-ebd8-11ea-91b3-ed9bc4738db2.jpg)
