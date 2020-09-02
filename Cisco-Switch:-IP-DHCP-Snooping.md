@@ -1,22 +1,24 @@
 
 ### Configuration:
 
-Step 1: Configure DHCP Snooping trusted interfaces. Trusted interfaces usually connected to DHCP Server and Trunk interfaces.
+Step 1: **Configure DHCP Snooping trusted interfaces. Trusted interfaces have to be "_Trunk_" connections and connections between switch and DHCP server. By default all interfaces are untrusted.**
+
+ `configure terminal`
  
  `interface g0/0`
 
  `ip dhcp snooping trust`
     
     
-Step 2: Enable DHCP snooping on VLAN.
+Step 2: **Enable DHCP snooping on VLAN.**
   
  `ip dhcp snooping vlan 100`
   
-Step 3: Activate DHCP Snooping on the switch.
+Step 3: **Activate DHCP Snooping on the switch.**
   
  `ip dhcp snooping`
   
-Step 4: Enable IP Snooping on interfaces, which connected to client devices.
+Step 4: **Enable IP Snooping on interfaces, which connected to client devices.**
   
  `interface g0/1`
 
@@ -36,12 +38,5 @@ Step 4: Enable IP Snooping on interfaces, which connected to client devices.
 
  `show ip dhcp snooping statistics`
 
-- IP Snooping
-
- `show ip source binding`
-
- `show ip source binding dhcp-snooping`
-
- `show ip source binding vlan 100`
 
 ***
