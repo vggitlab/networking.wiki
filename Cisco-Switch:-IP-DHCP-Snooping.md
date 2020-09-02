@@ -18,12 +18,6 @@ Step 3: **Activate DHCP Snooping on the switch.**
   
  `ip dhcp snooping`
   
-Step 4: **Enable IP Snooping on interfaces, which connected to client devices.**
-  
- `interface g0/1`
-
-  `ip verify source`
-  
 
 ***
 
