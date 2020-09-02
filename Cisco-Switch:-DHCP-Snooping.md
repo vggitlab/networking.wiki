@@ -22,7 +22,6 @@ Step 3: **Activate DHCP Snooping on the switch.**
 ***
 
 ### Verification commands:
-- DHCP Snooping
 
  `show ip dhcp snooping`
 
