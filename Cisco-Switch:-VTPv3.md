@@ -12,3 +12,19 @@
   `vtp password CCNP hidden`
 
   `do vtp primary`
+
+***
+
+### Verification Commands:
+  
+  `show vtp status`
+
+  `show vtp password`
+
+  `show vtp interface`
+
+  `show vtp devices`
+
+  `show vtp counters`
+
+***
