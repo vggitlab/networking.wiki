@@ -2,12 +2,23 @@
 - VTP minimizes misconfigurations and configuration inconsistencies that can result in a number of problems, such as duplicate VLAN names, incorrect VLAN-type specifications, and security violations.
 
 ### Configuration:
-- Version 2 (Version 1 is default)
   
-  `vtp domain SWITCH`
-
   `vtp version 2`
+
+  `vtp domain SWITCH`
 
   `vtp mode server`
 
   `vtp password CCNP`
+
+- Version 3 
+
+  `vtp version 3`
+
+  `vtp domain SWITCH`
+  
+  `vtp mode server`
+
+  `vtp password CCNP hidden`
+
+  `do vtp primary`
