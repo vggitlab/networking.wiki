@@ -10,15 +10,3 @@
   `vtp mode server`
 
   `vtp password CCNP`
-
-- Version 3 
-
-  `vtp version 3`
-
-  `vtp domain SWITCH`
-  
-  `vtp mode server`
-
-  `vtp password CCNP hidden`
-
-  `do vtp primary`
